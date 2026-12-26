@@ -23,7 +23,7 @@
 
 <p align="center">
  <a href="https://pronouns.cc/@FinnyFxnny">
-    <img src="https://media.discordapp.net/attachments/1328524599612407859/1583309769614168186/New_board_11.png?ex=6b25eba1&is=6b249a21&hm=49e4fea1d6f14b5a10980804a4f73b32c7a9330784ed0273489acfe23d1dba46&format=webp&quality=lossless" width="45%" />
+    <img src="https://file.garden/axr5KT4dtjBteej2/New_board_11.webp" width="45%" />
 
 </a>
 
