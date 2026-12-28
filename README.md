@@ -1,5 +1,5 @@
 <p align="center">
-<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/bluefairy"><img src="https://file.garden/axr5KT4dtjBteej2/moonhanging" width="55%"><img src="https://file.garden/axr5KT4dtjBteej2/star." width="12%">
+  <img src="https://pixelsafari.neocities.org/stamps/more/unicorn.png"><img src="https://file.garden/axr5KT4dtjBteej2/bluerose"><img src="https://pixelsafari.neocities.org/stamps/more/unicorn.png">
 
 
 <p align="center">
