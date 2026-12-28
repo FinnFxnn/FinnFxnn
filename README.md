@@ -50,7 +50,7 @@
   
   ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly37.)${\textsf{\color{#FFD6A5} I'm almost always at Spawn , Sonic Area , or Marketplace on the Safe Server !! .⋆❀° }}$ ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly37.)
 
-![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31) ${\textsf{\color{#FDFFB6} Though you can find me near Bakery on Safe Server 2 Or the Homestuck Area at the 18+ Server !! .⋆❀° }}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31)
+![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31) ${\textsf{\color{#FDFFB6} Though you can find me near the Bakery on Safe Server 2 !! Or the Homestuck Area at the 18+ Server !! .⋆❀° }}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31)
 
 ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly38.)${\textsf{\color{#CAFFBF} If I'm anywhere else on the map , I'm either with friends or isolating to focus on stuff !! .⋆❀° }}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly38.)
 
