@@ -92,10 +92,10 @@ ${\textsf{\color{#f6e8c8} I'm online often , but I'm almost always offtab , whis
                                  
   </a>
 
+
+  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Schoolbell&size=22&pause=1000&color=F6E8C8&center=true&width=435&lines=There's+Always+Next+Year+%2C+Right+%3F)](https://git.io/typing-svg)
+
   
-
-</a>
-
 <p align="center">
   <img src="https://file.garden/axr5KT4dtjBteej2/guh%20(1).png" width="90%">
 
