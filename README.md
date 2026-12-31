@@ -2,6 +2,13 @@
   <img src="https://file.garden/axr5KT4dtjBteej2/bro17.png" width="90%">
 </a>
 
+<div></div>
+
+<div align="center">
+
+![Profile views](https://komarev.com/ghpvc/?username=finnfxnn&color=f6e8c8&style=flat&label=Campbell+Campers&abbreviated=true)
+
+<div></div>
 
 <p align="center">
  <a href="https://cxmpcxmpbell.straw.page/">
