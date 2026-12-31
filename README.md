@@ -32,7 +32,7 @@
 
 
 <p align="center">
-<a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1148828759496065064/1583306685005693028/New_board_10.png?ex=6b25e8c2&is=6b249742&hm=17573da55af0a8811ff5ae1a91950d5cdc76d7d6c60437b88b7680cf671b2061&format=webp&quality=lossless&width=1536&height=887" width="60%"/p>
+<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/salem.webp" width="60%"/p>
 
 </a>
 
