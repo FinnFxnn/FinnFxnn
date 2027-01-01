@@ -6,7 +6,7 @@
 
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=finnfxnn&color=f6e8c8&style=flat&label=Campbell+Campers&abbreviated=true)
+![Profile views](https://komarev.com/ghpvc/?username=finnfxnn&color=87712f&style=flat&label=Campbell+Campers&abbreviated=true)
 
 <div></div>
 
